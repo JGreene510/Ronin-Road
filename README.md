@@ -3,7 +3,9 @@
 **A pixel-art samurai beat-'em-up that runs right in your browser.**
 One HTML file. No downloads, no installs, no dependencies.
 
-### ▶ [Play it here](https://jgreene510.github.io/ronin-road/)
+<h1 align="center">
+  🎮 <a href="https://jgreene510.github.io/Cozy-Island-Match/">https://jgreene510.github.io/Cozy-Island-Match/</a>
+</h1>
 
 ![Main menu](menu.png)
 
