@@ -5,7 +5,7 @@ One HTML file. No downloads, no installs, no dependencies.
 
 ### ▶ [Play it here](https://jgreene510.github.io/ronin-road/)
 
-![Main menu](screenshots/menu.png)
+![Main menu](menu.png)
 
 ## The story
 
@@ -13,8 +13,8 @@ The shrine bell of Mizuhara village has been silent for forty days. Warlord Kuro
 
 Fight your way down five stretches of road, bow to the villagers you meet, rest at the shrines, and decide how you want to be remembered.
 
-![Orchard Road](screenshots/orchard-road.png)
-![Burned Mill](screenshots/burned-mill.png)
+![Orchard Road](orchard-road.png)
+![Burned Mill](burned-mill.png)
 
 ## Features
 
@@ -30,7 +30,7 @@ Fight your way down five stretches of road, bow to the villagers you meet, rest 
 - **Fully remappable controls** for keyboard and gamepad (Options menu). Settings are saved in your browser.
 - **Everything is generated in code:** the graphics are drawn on a canvas and the music and sound effects are synthesized live. There are no image or audio files.
 
-![Shrine](screenshots/shrine.png)
+![Shrine](shrine.png)
 
 ## Controls
 
@@ -67,7 +67,7 @@ index.html        the whole game (HTML + CSS + JavaScript)
 about.html        a styled About page
 ABOUT.md          the same About text for GitHub
 LICENSE           MIT license
-screenshots/      images used in this README
+*.png            screenshots used in this README
 ```
 
 ## Credits and dedication
