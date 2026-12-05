@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Ronin Road</title>
+<style>
+:root{--bg:#fbf6ea;--fg:#2a2236;--muted:#6b5f7a;--accent:#b0301c;--card:#fff;--line:#d9cfe0}
+@media (prefers-color-scheme: dark){:root{--bg:#120d1c;--fg:#f0e6d2;--muted:#a89bb8;--accent:#f5dd8a;--card:#1c1428;--line:#3a2a48}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 Georgia,'Times New Roman',serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+h1{font:bold 38px/1.1 'Courier New',monospace;color:var(--accent);margin:0 0 6px}
+h2{font:bold 20px 'Courier New',monospace;margin:36px 0 8px;color:var(--accent)}
+p,li{color:var(--fg)}.tag{color:var(--muted);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:20px 0}
+.dedication{font-style:italic;border-left:4px solid var(--accent);padding-left:16px;margin:24px 0}
+img{max-width:100%;border:1px solid var(--line);border-radius:6px;image-rendering:pixelated}
+a{color:var(--accent)}.play{display:inline-block;margin:8px 0 4px;padding:10px 20px;background:var(--accent);color:var(--bg);text-decoration:none;font:bold 16px 'Courier New',monospace;border-radius:6px}
+footer{margin-top:48px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>Ronin Road</h1>
+<p class="tag">A pixel-art samurai beat-'em-up for your browser.</p>
+<a class="play" href="index.html">Play the game</a>
+<img src="screenshots/orchard-road.png" alt="Sora fighting bandits on Orchard Road">
+
+<h2>Why this exists</h2>
+<p>When I was a kid, my brother Michael and I spent countless hours playing arcade-style brawlers. Ronin Road is a love letter to those afternoons. It is not a copy of anything: it is the game those memories pointed toward, built from scratch with its own characters, story, art and music.</p>
+<p class="dedication">Dedicated to my brother, Michael. This was inspired by you, and all the time we spent as kids playing Final Fight, and the Usagi Yojimbo game.</p>
+
+<h2>What it is</h2>
+<p>You play <strong>Sora</strong>, a wandering ronin who sets out to recover a stolen shrine bell from the warlord <strong>Kurogane</strong>. You travel five stages, face archers, spearmen, shadow ninjas and guards, survive hazards such as pits, fire and lightning, and meet villagers who can be honored or harmed.</p>
+
+<h2>The honor system</h2>
+<div class="card">
+<p>Bowing to villagers raises your honor, and striking an innocent one costs you dearly. Honor decides how much the shrines can heal you, whether the rival and the warlord offer you an honorable duel instead of an ambush, and how the story ends.</p>
+</div>
+
+<h2>How it was made</h2>
+<p>Ronin Road was <strong>programmed by AI and directed by John Greene</strong>. John described the game he wanted, tested every build and said what felt wrong, and the AI (Claude, from Anthropic) wrote and fixed the code. It is a single HTML file: every sprite is drawn in code and the soundtrack is synthesized live, with no image or audio files.</p>
+
+<h2>Credits</h2>
+<ul>
+<li><strong>Director and playtester:</strong> John Greene</li>
+<li><strong>Programming, art, music and sound:</strong> AI (Claude, by Anthropic)</li>
+<li><strong>Dedicated to:</strong> Michael</li>
+</ul>
+
+<footer>
+<p>Released under the MIT License. Ronin Road is an original work and is not affiliated with or endorsed by Capcom, Stan Sakai, or their publishers. Names of other games appear only in the dedication, to describe personal inspiration.</p>
+<p><a href="https://github.com/JGreene510">github.com/JGreene510</a></p>
+</footer>
+</main>
+</body>
+</html>
