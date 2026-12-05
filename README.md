@@ -52,14 +52,6 @@ Everything can be changed in **Options** on the main menu. On a controller, pres
 
 No setup needed. Download this repository and **double-click `index.html`**. It runs in any modern browser (Chrome, Edge, Firefox, Safari).
 
-If you prefer a local web server:
-
-```
-python3 -m http.server 8000
-```
-
-then open <http://localhost:8000>.
-
 ## Project layout
 
 ```
