@@ -59,7 +59,7 @@ index.html        the whole game (HTML + CSS + JavaScript)
 about.html        a styled About page
 ABOUT.md          the same About text for GitHub
 LICENSE           MIT license
-*.png            screenshots used in this README
+*.png             screenshots used in this README
 ```
 
 ## Credits and dedication
