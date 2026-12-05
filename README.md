@@ -15,6 +15,7 @@ Fight your way down five stretches of road, bow to the villagers you meet, rest 
 
 ![Orchard Road](orchard-road.png)
 ![Burned Mill](burned-mill.png)
+![Shrine](shrine.png)
 
 ## Features
 
@@ -30,7 +31,7 @@ Fight your way down five stretches of road, bow to the villagers you meet, rest 
 - **Fully remappable controls** for keyboard and gamepad (Options menu). Settings are saved in your browser.
 - **Everything is generated in code:** the graphics are drawn on a canvas and the music and sound effects are synthesized live. There are no image or audio files.
 
-![Shrine](shrine.png)
+
 
 ## Controls
 
