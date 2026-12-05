@@ -72,8 +72,6 @@ LICENSE           MIT license
 
 ## Credits and dedication
 
-*Dedicated to my brother, Michael. This was inspired by you, and all the time we spent as kids playing Final Fight, and the Usagi Yojimbo game.*
-
 Programmed by AI, Directed by John Greene.
 
 Read more in [ABOUT.md](ABOUT.md).
