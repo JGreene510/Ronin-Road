@@ -4,7 +4,7 @@
 One HTML file. No downloads, no installs, no dependencies.
 
 <h1 align="center">
-  🎮 <a href="https://jgreene510.github.io/Cozy-Island-Match/">https://jgreene510.github.io/Cozy-Island-Match/</a>
+  🎮 <a href="https://jgreene510.github.io/Ronin-Road/">https://jgreene510.github.io/Cozy-Island-Match/</a>
 </h1>
 
 ![Main menu](menu.png)
